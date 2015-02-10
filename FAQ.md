@@ -1,7 +1,6 @@
 # YcmdCompletion FAQ
 
-**Q:**
-> I would like to ask you for some help since I'm not being able to get it working. I was though successful in setting up Ycmd for Vim. 
+### Q: I have completed [Building YCMD](https://github.com/Valloric/ycmd#building) instructions, but plugin still doesn't work.
 
 > I'm getting:
 
@@ -16,8 +15,7 @@
 > 	`"ycmd_server": "http://127.0.0.1"`
 > `}`
 
-**A:** 
-> You probably have no settings for ycmd daemon, so when you start ycmd, it has no information about your HMAC key.
+### A: You probably have no settings for ycmd daemon, so when you start ycmd, it has no information about your HMAC key.
 
 > So, you can start from reading [this part](https://github.com/Valloric/ycmd#user-level-customization) of YCMD docs
 
