@@ -1,5 +1,3 @@
-# YcmdCompletion FAQ
-
 ### Q: I have completed [Building YCMD](https://github.com/Valloric/ycmd#building) instructions, but plugin still doesn't work.
 
 > I'm getting:
